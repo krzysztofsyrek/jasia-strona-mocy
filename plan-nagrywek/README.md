@@ -3,7 +3,7 @@
 Materiały robocze do odcinków na kanał Jasia. Dla każdego tematu jest osobny plik z:
 
 1. **Bazą wiedzy** – fakty, liczby i daty do nauczenia się przed nagraniem
-2. **Mitami do obalenia** – rzeczy, które „wszyscy wiedzą", a które są nieprawdą
+2. **Mitami do obalenia** – rzeczy, które „wszyscy wiedzą”, a które są nieprawdą
 3. **Strukturą odcinka** – rozpiska minuta po minucie na 10–12 minut
 4. **Scenariuszem** – gotowy tekst do przećwiczenia (nie do czytania z kartki!)
 5. **Eksperymentami** – co nagrać, czego potrzeba, ile to trwa
@@ -22,10 +22,13 @@ Materiały robocze do odcinków na kanał Jasia. Dla każdego tematu jest osobny
 
 Oryginalna transkrypcja odręcznych notatek: [../notatki-jasia-plan-na-filmy.md](../notatki-jasia-plan-na-filmy.md)
 
+**Wersja do druku i udostępnienia:** [Jas-plan-nagrywek.pdf](Jas-plan-nagrywek.pdf) – całość w jednym pliku,
+ze spisem treści i zakładkami. Przebudowa po zmianach w plikach źródłowych: `python3 build-pdf.py`
+
 ## Co zrobić najpierw
 
 1. **Siatkówka – nagrać i wypuścić teraz.** EuroVolley mężczyzn trwa 9–26 września 2026, Polska gra w Sofii. W trakcie mistrzostw temat sam się wyszukuje. Szczegóły: [05-sporty-cykl.md](05-sporty-cykl.md)
-2. **Poprawić dwa mity z oryginalnych notatek.** W odręcznym planie było „psy widzą na czarno i biało" i „gołębie 360°" – **oba są nieprawdziwe**. To nie problem, tylko prezent: obalenie własnego błędu to najmocniejszy materiał w odcinku o zwierzętach.
+2. **Poprawić dwa mity z oryginalnych notatek.** W odręcznym planie było „psy widzą na czarno i biało” i „gołębie 360°” – **oba są nieprawdziwe**. To nie problem, tylko prezent: obalenie własnego błędu to najmocniejszy materiał w odcinku o zwierzętach.
 3. **Zaklepać terminy u gości.** Weterynarz-okulista i planetarium mają kalendarze zajęte na tygodnie do przodu – pisz dużo wcześniej niż planujesz nagranie.
 
 ---
@@ -36,12 +39,12 @@ Ta sama kościec pasuje do każdego tematu. Odcinek dzieli się na **bloki po 60
 
 | Czas | Blok | Co się dzieje |
 |------|------|---------------|
-| 0:00–0:30 | **HAK** | Zaskakujące pytanie albo efekt. Żadnego „cześć, witam was w kolejnym odcinku". Najpierw ciekawość, potem powitanie. |
+| 0:00–0:30 | **HAK** | Zaskakujące pytanie albo efekt. Żadnego „cześć, witam was w kolejnym odcinku”. Najpierw ciekawość, potem powitanie. |
 | 0:30–1:00 | **Powitanie + obietnica** | Kim jestem, o czym będzie odcinek, co widz będzie wiedział na końcu. Krótko. |
 | 1:00–3:00 | **Blok 1 – podstawa** | Najprostsze wyjaśnienie tematu. Jedna myśl, jedna analogia. |
-| 3:00–5:00 | **Blok 2 – historia / „jak to odkryto"** | Ludzie, daty, anegdoty. Dzieci zapamiętują historie, nie definicje. |
+| 3:00–5:00 | **Blok 2 – historia / „jak to odkryto”** | Ludzie, daty, anegdoty. Dzieci zapamiętują historie, nie definicje. |
 | 5:00–7:00 | **EKSPERYMENT albo GOŚĆ** | Środek odcinka to najmocniejszy punkt. Coś się dzieje, nie tylko mówi. |
-| 7:00–9:00 | **Blok 3 – „a teraz uwaga"** | Najciekawszy fakt / obalenie mitu / rzecz, o której nikt nie wiedział. |
+| 7:00–9:00 | **Blok 3 – „a teraz uwaga”** | Najciekawszy fakt / obalenie mitu / rzecz, o której nikt nie wiedział. |
 | 9:00–10:00 | **Podsumowanie** | Trzy rzeczy do zapamiętania. Powtórzone własnymi słowami. |
 | 10:00–10:30 | **Pytanie do widzów + zapowiedź** | Pytanie do komentarzy, zapowiedź następnego odcinka, subskrypcja. |
 
@@ -53,8 +56,8 @@ Ta sama kościec pasuje do każdego tematu. Odcinek dzieli się na **bloki po 60
 - **Reguła 3 faktów.** Widz zapamięta maksymalnie trzy rzeczy. Wybierz je świadomie na początku pracy i powtórz je w podsumowaniu.
 - **Zmiana co 90 sekund.** Inne ujęcie, inne miejsce, plansza, rekwizyt, gość. Cokolwiek.
 - **Rekwizyt zamiast slajdu.** Lepiej trzymać w ręku kość z karbami z plasteliny niż pokazać zdjęcie.
-- **Liczba musi mieć porównanie.** „9,81 m/s²" nic nie znaczy. „Po sekundzie spadania lecisz już szybciej niż samochód w mieście" – znaczy.
-- **Nie udawaj, że wiesz wszystko.** „Naukowcy się o to wciąż spierają" to mocniejszy tekst niż zmyślona pewność.
+- **Liczba musi mieć porównanie.** „9,81 m/s²” nic nie znaczy. „Po sekundzie spadania lecisz już szybciej niż samochód w mieście” – znaczy.
+- **Nie udawaj, że wiesz wszystko.** „Naukowcy się o to wciąż spierają” to mocniejszy tekst niż zmyślona pewność.
 
 ---
 
@@ -70,10 +73,10 @@ Gość ratuje odcinek, bo daje 3–5 minut materiału innego niż wszystko dooko
 
 **Zasady rozmowy**
 
-- Pytania **otwarte**, nigdy takie, na które da się odpowiedzieć „tak"/„nie". Zamiast „czy pies widzi kolory?" → „co pies widzi, kiedy patrzy na czerwoną piłkę na trawie?".
+- Pytania **otwarte**, nigdy takie, na które da się odpowiedzieć „tak”/„nie”. Zamiast „czy pies widzi kolory?” → „co pies widzi, kiedy patrzy na czerwoną piłkę na trawie?”.
 - Maksymalnie **6 pytań** na 5 minut materiału. Reszta to dopytywanie.
-- Najlepsze pytanie to zawsze: **„a co Pana/Panią najbardziej zaskoczyło, kiedy się tego uczył/a?"**
-- Jeśli gość mówi trudnym językiem – poproś wprost: „a jak by to Pan wytłumaczył mojemu młodszemu bratu?". To zdanie ratuje każdy wywiad.
+- Najlepsze pytanie to zawsze: **„a co Pana/Panią najbardziej zaskoczyło, kiedy się tego uczył/a?”**
+- Jeśli gość mówi trudnym językiem – poproś wprost: „a jak by to Pan wytłumaczył mojemu młodszemu bratu?”. To zdanie ratuje każdy wywiad.
 - Nagrywaj **przebitki**: ręce gościa, sprzęt, miejsce. Bez tego montaż to jedno statyczne ujęcie przez 5 minut.
 
 **Zgody**
@@ -115,7 +118,7 @@ Gość ratuje odcinek, bo daje 3–5 minut materiału innego niż wszystko dooko
 Kanał popularnonaukowy żyje z zaufania. Jedna powtórzona bzdura kosztuje więcej niż dziesięć dobrych odcinków.
 
 1. **Każda liczba ma źródło.** Jeśli nie udało się znaleźć źródła – liczba nie wchodzi do odcinka. W plikach tematycznych liczby bez potwierdzenia są oznaczone jako niepewne.
-2. **Rozróżniaj fakt od legendy.** Jabłko Newtona, Galileusz i Krzywa Wieża, kosze na brzoskwinie – część z tych historii jest prawdziwa, część podkoloryzowana. W odcinku można powiedzieć: „tak się opowiada, ale historycy nie są zgodni" – i to jest ciekawsze niż gładka bajka.
-3. **Obalanie mitu to dobry materiał.** „Myślałeś, że psy widzą czarno-biało? Ja też tak myślałem" – to szczere i działa lepiej niż wykład.
+2. **Rozróżniaj fakt od legendy.** Jabłko Newtona, Galileusz i Krzywa Wieża, kosze na brzoskwinie – część z tych historii jest prawdziwa, część podkoloryzowana. W odcinku można powiedzieć: „tak się opowiada, ale historycy nie są zgodni” – i to jest ciekawsze niż gładka bajka.
+3. **Obalanie mitu to dobry materiał.** „Myślałeś, że psy widzą czarno-biało? Ja też tak myślałem” – to szczere i działa lepiej niż wykład.
 4. **Jak się pomylisz – sprostuj.** Przypięty komentarz pod filmem albo wzmianka w następnym odcinku.
 5. **Bezpieczeństwo przy eksperymentach.** Ogień, ostre narzędzia, chemia, wysokość – tylko z dorosłym w kadrze lub tuż obok. Jeśli czegoś nie wolno powtarzać w domu, trzeba to powiedzieć **w odcinku**, a nie tylko w opisie.

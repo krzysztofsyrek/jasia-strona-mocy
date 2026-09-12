@@ -1,10 +1,10 @@
 # Odcinek 4: LEGO – historia firmy
 
 **Format:** pojedynczy odcinek, 10–12 minut
-**Tytuł roboczy:** „Klocek z 1958 roku wciąż pasuje do dzisiejszego. Sprawdziłem"
+**Tytuł roboczy:** „Klocek z 1958 roku wciąż pasuje do dzisiejszego. Sprawdziłem”
 **Główne pytanie:** jak zabawka wymyślona przez zbankrutowanego stolarza stała się najpopularniejszą na świecie?
 
-Legenda: **[P]** potwierdzone w wiarygodnym źródle · **[?]** powtarzana ciekawostka bez twardego źródła – **mów „podobno" albo pomiń**
+Legenda: **[P]** potwierdzone w wiarygodnym źródle · **[?]** powtarzana ciekawostka bez twardego źródła – **mów „podobno” albo pomiń**
 
 ---
 
@@ -20,8 +20,8 @@ Legenda: **[P]** potwierdzone w wiarygodnym źródle · **[?]** powtarzana cieka
 
 **10 sierpnia 1932** – po kryzysie w budownictwie Ole Kirk zaczyna produkować drabiny, deski do prasowania i **zabawki drewniane**: skarbonki, kaczki na kółkach, autka. Syn Godtfred dołącza do firmy w wieku **12 lat** **[P]**.
 
-**1934** – nazwa **LEGO**, skrót od duńskiego **„LEg GOdt"** = **„baw się dobrze"** **[P]**.
-⚠️ **Mini-fact-check do odcinka:** krążące tłumaczenie „lego po łacinie znaczy składam" jest **naciągane**. Klasyczne łacińskie *lego* znaczy „zbieram / czytam". Sama firma mówi, że to przypadkowa zbieżność, odkryta później.
+**1934** – nazwa **LEGO**, skrót od duńskiego **„LEg GOdt”** = **„baw się dobrze”** **[P]**.
+⚠️ **Mini-fact-check do odcinka:** krążące tłumaczenie „lego po łacinie znaczy składam” jest **naciągane**. Klasyczne łacińskie *lego* znaczy „zbieram / czytam”. Sama firma mówi, że to przypadkowa zbieżność, odkryta później.
 
 ### Skąd wziął się klocek
 
@@ -53,7 +53,7 @@ W latach 2003–2004 LEGO było **miesiące od bankructwa** **[P – dane z ofic
 
 **Ratunek:** **Jørgen Vig Knudstorp**, 35-letni były konsultant, zostaje szefem w 2004 r. – **pierwszy spoza rodziny**. Ciął liczbę różnych elementów z **13 000 do 7 000**, sprzedał parki Legoland, zamknął gry wideo i **wrócił do klocka**. Już w 2006 r. marża wróciła do 15,6%. W 2025 r. firma miała rekordowe przychody **83,5 mld DKK** **[P]**.
 
-> **Puenta dla dziecka:** „LEGO prawie zbankrutowało nie dlatego, że robiło za mało rzeczy. Tylko dlatego, że robiło **za dużo różnych**."
+> **Puenta dla dziecka:** „LEGO prawie zbankrutowało nie dlatego, że robiło za mało rzeczy. Tylko dlatego, że robiło **za dużo różnych**.”
 
 ---
 
@@ -87,7 +87,7 @@ Latem 2004 r. napisał program, który liczył **cały tydzień**. Wyszło **915
 
 **Materiał:** **ABS** – twardy, sprężysty, odporny na uderzenia, świetnie trzyma wymiar. Wtrysk w temperaturze ok. 230–310°C, cykl ok. **10 sekund**.
 
-**Mechanizm:** to **pasowanie z wciskiem**. Wypustka jest odrobinę **za duża** na szczelinę między tubką a ścianką. Plastik lekko się odkształca, a **tarcie** trzyma klocki razem. Wypustka dotyka w trzech punktach: tubki i dwóch ścianek. To jest „clutch power".
+**Mechanizm:** to **pasowanie z wciskiem**. Wypustka jest odrobinę **za duża** na szczelinę między tubką a ścianką. Plastik lekko się odkształca, a **tarcie** trzyma klocki razem. Wypustka dotyka w trzech punktach: tubki i dwóch ścianek. To jest „clutch power”.
 
 **Wymiary do pokazania suwmiarką [P]:**
 - klocek 2×4: **31,8 × 15,8 × 9,6 mm**
@@ -97,13 +97,13 @@ Latem 2004 r. napisał program, który liczył **cały tydzień**. Wyszło **915
 **Sprytny szczegół, który warto pokazać:** klocek jest o **0,2 mm węższy** niż siatka (2 × 8 = 16, a klocek ma 15,8). Dzięki temu klocki postawione obok siebie **nie zakleszczają się**.
 
 > ⚠️ **OSTRZEŻENIE – tolerancja 0,002 mm.** Ta liczba krąży po internecie, ale **nie udało się jej potwierdzić w żadnym źródle pierwotnym LEGO**. Źródła bliższe firmie podają: **formy dokładne do 0,005 mm**, tolerancja wypustki **±0,01 mm**.
-> **Mów: „0,005 mm"** albo, bezpieczniej i ładniej: **„tysięczne części milimetra – kilkadziesiąt razy cieniej niż ludzki włos"** (włos ma ok. 0,07 mm).
+> **Mów: „0,005 mm”** albo, bezpieczniej i ładniej: **„tysięczne części milimetra – kilkadziesiąt razy cieniej niż ludzki włos”** (włos ma ok. 0,07 mm).
 
-> ⚠️ **18 wadliwych klocków na milion** – powtarzane od lat, przypisywane LEGO, ale **bez aktualnego źródła pierwotnego**. Podawaj jako „LEGO deklaruje", nie jako fakt.
+> ⚠️ **18 wadliwych klocków na milion** – powtarzane od lat, przypisywane LEGO, ale **bez aktualnego źródła pierwotnego**. Podawaj jako „LEGO deklaruje”, nie jako fakt.
 
 ### Test Open University – najlepiej udokumentowany eksperyment [P]
 
-Na zlecenie audycji BBC „More or Less" (grudzień 2012) wydział inżynierii Open University zgniatał klocki 2×2 w maszynie wytrzymałościowej:
+Na zlecenie audycji BBC „More or Less” (grudzień 2012) wydział inżynierii Open University zgniatał klocki 2×2 w maszynie wytrzymałościowej:
 
 - średnia siła niszcząca: **4 240 N** = ciężar **432 kg**
 - klocek waży **1,152 g**
@@ -117,7 +117,7 @@ Na zlecenie audycji BBC „More or Less" (grudzień 2012) wydział inżynierii O
 ## 4. Ciekawostki
 
 **Historia z kaczkami – najlepsza scena do opowiedzenia [P, kanoniczna w LEGO].**
-Motto firmy: **„Det bedste er ikke for godt"** – *„tylko najlepsze jest wystarczająco dobre"*. Drewniana tabliczka wisiała w warsztacie Ole Kirka w latach 30.
+Motto firmy: **„Det bedste er ikke for godt”** – *„tylko najlepsze jest wystarczająco dobre”*. Drewniana tabliczka wisiała w warsztacie Ole Kirka w latach 30.
 Młody **Godtfred pochwalił się ojcu**, że zaoszczędził, lakierując partię drewnianych kaczek **dwiema** warstwami zamiast trzech. Ojciec kazał mu jechać na stację, odebrać skrzynie, rozpakować, polakierować **po raz trzeci**, spakować i odwieźć z powrotem – **sam, w nocy**.
 
 **Kiddicraft.** Hilary Page zmarł w 1957 r., **nie wiedząc, co stanie się z jego pomysłem**. LEGO wykupiło resztę praw do projektów Kiddicraft od jego spadkobierców dopiero w **1981 r.** **[P]**
@@ -127,11 +127,11 @@ Kluczowa różnica: klocek Page'a **nie miał tubek w środku** – dlatego trzy
 
 **Czy LEGO robi się w Polsce? NIE.** Fabryk jest sześć: **Billund** (Dania), **Nyíregyháza** (Węgry), **Kladno** (Czechy), Monterrey (Meksyk), Jiaxing (Chiny), Binh Duong (Wietnam, od 2025). Siódma powstaje w Wirginii (USA), otwarcie w 2027.
 **Polski wątek:** LEGO Polska Sp. z o.o. w Warszawie zajmuje się dystrybucją i marketingiem, nie produkcją. **Najbliższa fabryka to Kladno pod Pragą – ok. 400 km od Wrocławia.**
-> Fajny punkt dla dzieci: **„twoje klocki najprawdopodobniej przyjechały z Czech albo z Węgier"**.
+> Fajny punkt dla dzieci: **„twoje klocki najprawdopodobniej przyjechały z Czech albo z Węgier”**.
 
 **Materiały roślinne – uczciwy wątek [P].** Od 2018 r. LEGO robi elementy z **bio-polietylenu z trzciny cukrowej** – ponad 200 rodzajów (drzewka, listki, krzaczki, akcesoria minifigurek), w mniej więcej połowie zestawów.
 W czerwcu 2021 r. LEGO pokazało prototypowy klocek z **recyklingowanego PET z butelek**. Ale w **2023 r. projekt porzucono** – bo cały cykl produkcji wychodził **bardziej emisyjny** niż obecny.
-> **Bardzo dobra puenta:** „nawet wielka firma czasem próbuje, sprawdza i mówi wprost: **to nie działa**. I to nie jest porażka – to jest uczciwość."
+> **Bardzo dobra puenta:** „nawet wielka firma czasem próbuje, sprawdza i mówi wprost: **to nie działa**. I to nie jest porażka – to jest uczciwość.”
 
 ---
 
@@ -141,7 +141,7 @@ W czerwcu 2021 r. LEGO pokazało prototypowy klocek z **recyklingowanego PET z b
 2. **Kompatybilność wsteczna od 1958 r.** Klocek dziadka pasuje do klocka wnuka. **Prawie żaden produkt na świecie nie ma prawie 70 lat wstecznej zgodności** – żadna ładowarka, żadna gra, żaden telefon.
 3. **Ograniczenie rodzi kreatywność.** Sześć klocków 2×4 to prawie miliard układów. Mało zasad, nieskończenie wiele wyników – **dokładnie jak alfabet albo nuty**.
 
-**Badania [P, recenzowane]:** dzieci trenowane w konstruowaniu z klocków wypadają lepiej w zadaniach arytmetycznych niż grupa kontrolna; **ustrukturyzowana** zabawa klockami daje większy przyrost niż całkiem swobodna. Zabawa klockami rozwija też **język przestrzenny** („nad", „obok", „w poprzek"), a umiejętności przestrzenne dobrze przenoszą się na przedmioty ścisłe.
+**Badania [P, recenzowane]:** dzieci trenowane w konstruowaniu z klocków wypadają lepiej w zadaniach arytmetycznych niż grupa kontrolna; **ustrukturyzowana** zabawa klockami daje większy przyrost niż całkiem swobodna. Zabawa klockami rozwija też **język przestrzenny** („nad”, „obok”, „w poprzek”), a umiejętności przestrzenne dobrze przenoszą się na przedmioty ścisłe.
 ⚠️ **Powiedz uczciwie:** badania dotyczą **klocków konstrukcyjnych w ogóle**, nie konkretnie marki LEGO.
 
 ---
@@ -150,15 +150,15 @@ W czerwcu 2021 r. LEGO pokazało prototypowy klocek z **recyklingowanego PET z b
 
 | Czas | Blok | Treść |
 |------|------|-------|
-| 0:00–0:40 | **HAK** | Jaś trzyma dwa klocki: jeden nowy, jeden od rodziców/dziadków. Łączy je – **pasują idealnie**. „Ten jest starszy ode mnie o trzydzieści lat. A pasuje. Żaden telefon, żadna ładowarka tak nie potrafi." |
+| 0:00–0:40 | **HAK** | Jaś trzyma dwa klocki: jeden nowy, jeden od rodziców/dziadków. Łączy je – **pasują idealnie**. „Ten jest starszy ode mnie o trzydzieści lat. A pasuje. Żaden telefon, żadna ładowarka tak nie potrafi.” |
 | 0:40–1:10 | Powitanie | Zapowiedź: skąd się wzięło LEGO, dlaczego prawie zbankrutowało i ile naprawdę można zbudować z sześciu klocków. |
 | 1:10–3:00 | **Blok 1: stolarz, który wszystko stracił** | Billund, kryzys, pożar 1924. 1932 – drewniane kaczki. **Historia z trzecią warstwą lakieru.** |
 | 3:00–4:30 | **Blok 2: klocek, który się rozpadał** | 1947 – wtryskarka i klocek Page'a. 1949 – porażka. **28 stycznia 1958 – tubki.** Ole Kirk umiera w tym samym roku. |
 | 4:30–6:30 | **EKSPERYMENT: suwmiarka + clutch power** | Pomiar starego i nowego klocka. Pomiar siły trzymania wagą kuchenną. |
 | 6:30–8:00 | **Blok 3: 915 103 765** | Historia Sørena Eilersa. Facet, który nie uwierzył tabliczce w muzeum. |
-| 8:00–9:30 | **Blok 4: prawie koniec** | Kryzys 2003–2004. Dlaczego „za dużo różnych rzeczy" prawie zabiło firmę. |
-| 9:30–10:30 | **Wyzwanie „6 klocków, 60 sekund"** | Jaś + rodzeństwo/kolega. Każdy buduje coś z sześciu klocków 2×4. |
-| 10:30–11:00 | Podsumowanie + pytanie | Trzy fakty. Pytanie: „Pokażcie w komentarzu, co zbudowaliście z sześciu klocków." |
+| 8:00–9:30 | **Blok 4: prawie koniec** | Kryzys 2003–2004. Dlaczego „za dużo różnych rzeczy” prawie zabiło firmę. |
+| 9:30–10:30 | **Wyzwanie „6 klocków, 60 sekund”** | Jaś + rodzeństwo/kolega. Każdy buduje coś z sześciu klocków 2×4. |
+| 10:30–11:00 | Podsumowanie + pytanie | Trzy fakty. Pytanie: „Pokażcie w komentarzu, co zbudowaliście z sześciu klocków.” |
 
 ### Trzy fakty do zapamiętania
 
@@ -183,7 +183,7 @@ Pomyślcie o tym przez sekundę. Ładowarka do telefonu sprzed pięciu lat już 
 A klocek zaprojektowany w **1958 roku** wchodzi w dzisiejszy jak nowy.
 
 Jak to możliwe? I skąd w ogóle wzięła się firma, która to wymyśliła?
-Uprzedzam: zaczyna się od pożaru i bankructwa."
+Uprzedzam: zaczyna się od pożaru i bankructwa.”
 
 ### Blok 1 – kaczki
 
@@ -191,7 +191,7 @@ Uprzedzam: zaczyna się od pożaru i bankructwa."
 **Ole Kirk Christiansen** jest stolarzem. I ma bardzo zły okres. Kryzys — nikt nie buduje domów, więc nikt nie potrzebuje stolarza. A osiem lat wcześniej spłonął mu warsztat **razem z domem**, bo jego synowie bawili się wiórami i zaprószyli ogień.
 
 Więc Ole Kirk robi to, co umie: struga z drewna. Drabiny, deski do prasowania… i **zabawki**. Kaczki na kółkach, autka, skarbonki.
-Dwa lata później wymyśla nazwę: **LEGO**. To skrót od duńskiego „**LEg GOdt**" — „**baw się dobrze**".
+Dwa lata później wymyśla nazwę: **LEGO**. To skrót od duńskiego „**LEg GOdt**” — „**baw się dobrze**”.
 
 I teraz historia, która mówi o tej firmie wszystko.
 
@@ -203,7 +203,7 @@ Ojciec kazał mu wsiąść w wóz, pojechać na stację, **odebrać wszystkie sk
 Sam. **W nocy.**
 
 Nad warsztatem wisiała tabliczka: **»Tylko najlepsze jest wystarczająco dobre«.**
-Chyba Godtfred ją wtedy zrozumiał."
+Chyba Godtfred ją wtedy zrozumiał.”
 
 ### Blok 2 – klocek, który się rozpadał
 
@@ -222,7 +222,7 @@ Aż **28 stycznia 1958 roku**, o godzinie **13:58**, Godtfred złożył w urzęd
 Widzicie te trzy tubki? To cała tajemnica. Wypustka klocka na górze wciska się **między tubkę a ściankę** — i dotyka w trzech miejscach naraz. Nie ma magnesów, nie ma kleju. **Jest tarcie.**
 
 LEGO do dziś obchodzi 28 stycznia jako **urodziny klocka**.
-A Ole Kirk… umarł w tym samym roku. Nie zobaczył, co z tego wyrosło."
+A Ole Kirk… umarł w tym samym roku. Nie zobaczył, co z tego wyrosło.”
 
 ### Blok 3 – Søren Eilers
 
@@ -243,7 +243,7 @@ Prawie **dziewięć razy więcej**, niż podawało LEGO.
 Inny matematyk sprawdził to niezależnie i dostał to samo. Wynik opublikowano w prawdziwym czasopiśmie naukowym. A LEGO — i za to ich szanuję — **poprawiło swoją liczbę** i dziś podaje tę właściwą.
 
 I to jest cała nauka w jednej historii. **Facet poszedł do muzeum, nie uwierzył tabliczce i sprawdził.**
-Wy też tak możecie. Ze mną zresztą też — jeśli powiem coś, co wam nie pasuje, sprawdźcie mnie."
+Wy też tak możecie. Ze mną zresztą też — jeśli powiem coś, co wam nie pasuje, sprawdźcie mnie.”
 
 ### Blok 4 – kryzys
 
@@ -260,7 +260,7 @@ Wrócili do klocka.
 
 Dwa lata później firma znowu zarabiała. Dziś ma rekordowe wyniki.
 
-Morał, który zapamiętałem: **czasem wygrywa nie ten, kto robi najwięcej, tylko ten, kto wie, co umie najlepiej.**"
+Morał, który zapamiętałem: **czasem wygrywa nie ten, kto robi najwięcej, tylko ten, kto wie, co umie najlepiej.**”
 
 ---
 
@@ -272,7 +272,7 @@ Morał, który zapamiętałem: **czasem wygrywa nie ten, kto robi najwięcej, ty
 | 2 | **Pomiar clutch power wagą kuchenną** | waga kuchenna, haczyk/sznurek, 2 klocki 2×4 | 15 min |
 | 3 | **Ile udźwignie połączenie dwóch klocków** | jw. + butelki z wodą | 10 min |
 | 4 | **Zgniatanie wieży** | 30–50 klocków, deska | 10 min |
-| 5 | **Wyzwanie „6 klocków, 60 sekund"** | 6 klocków 2×4 na osobę, stoper | 5 min |
+| 5 | **Wyzwanie „6 klocków, 60 sekund”** | 6 klocków 2×4 na osobę, stoper | 5 min |
 | 6 | **Most z klocków** | klocki, dwa stosy, obciążniki | 15 min |
 
 **Szczegóły:**
@@ -281,7 +281,7 @@ Morał, który zapamiętałem: **czasem wygrywa nie ten, kto robi najwięcej, ty
 2. **Clutch power.** Połącz dwa klocki, dolny przytrzymaj, górny ciągnij przez haczyk do góry z wagą. Odczyt w gramach × 0,00981 = niutony. **Powtórz 10 razy i policz średnią** – to uczy o powtarzalności pomiaru i jest realnym pomiarem, a nie powtórzoną ciekawostką.
 3. **Udźwig.** Ten sam układ, ale wieszasz butelki z wodą. Klocek waży 1,15 g – policz, ile razy więcej niż własna masa.
 4. **Wieża.** Zbuduj wieżę 30–50 klocków i dociskaj z góry deską. Zobaczysz **wyboczenie**, nie pęknięcie – czyli dokładnie to zastrzeżenie z badania Open University. **Porównaj wieżę 1×1 z wieżą przewiązaną na zakładkę (jak mur)** – druga zniesie dużo więcej.
-5. **Wyzwanie.** Puenta: „a możliwości było 915 103 765".
+5. **Wyzwanie.** Puenta: „a możliwości było 915 103 765”.
 6. **Most.** Rozpiętość 30 cm między dwoma stosami, obciążaj stopniowo. Porównaj most płaski z mostem z klocków ustawionych **na sztorc** – wprowadzenie do wytrzymałości belki bez żadnych wzorów.
 
 ---
@@ -299,7 +299,7 @@ Morał, który zapamiętałem: **czasem wygrywa nie ten, kto robi najwięcej, ty
 
 **Pytania:**
 
-1. Kiedy pierwszy raz pomyślał Pan/Pani: „to już nie jest zabawka, to jest materiał"?
+1. Kiedy pierwszy raz pomyślał Pan/Pani: „to już nie jest zabawka, to jest materiał”?
 2. Czy da się wyczuć w palcach różnicę między klockiem z lat 80. a dzisiejszym?
 3. Jaki jest najtrudniejszy problem inżynierski przy budowie dużego modelu – co psuje się jako pierwsze?
 4. Ile klocków ma Pan/Pani w domu i jak je Pan/Pani sortuje?
@@ -310,14 +310,14 @@ Morał, który zapamiętałem: **czasem wygrywa nie ten, kto robi najwięcej, ty
 
 ## 10. Czego NIE mówić
 
-| Krążąca „ciekawostka" | Jak jest |
+| Krążąca „ciekawostka” | Jak jest |
 |---|---|
-| „Tolerancja 0,002 mm" | Brak potwierdzenia. Mów **0,005 mm** albo „tysięczne części milimetra". |
-| „18 wadliwych na milion" | Powtarzane od 20 lat bez aktualnego źródła. Mów „LEGO deklaruje". |
-| „Lego po łacinie znaczy składam" | Nadinterpretacja. Klasycznie *lego* = „zbieram/czytam". |
-| „86 klocków na osobę" | Prawda, ale z raportu za **2012 r.** Podawaj z datą. |
-| „4 mld minifigurek", „1,1 biliona elementów" | Szacunki mediów, nie oficjalne dane. |
-| „LEGO ma fabrykę w Polsce" | **Nie ma.** Najbliższe: Kladno (Czechy), Nyíregyháza (Węgry). |
+| „Tolerancja 0,002 mm” | Brak potwierdzenia. Mów **0,005 mm** albo „tysięczne części milimetra”. |
+| „18 wadliwych na milion” | Powtarzane od 20 lat bez aktualnego źródła. Mów „LEGO deklaruje”. |
+| „Lego po łacinie znaczy składam” | Nadinterpretacja. Klasycznie *lego* = „zbieram/czytam”. |
+| „86 klocków na osobę” | Prawda, ale z raportu za **2012 r.** Podawaj z datą. |
+| „4 mld minifigurek”, „1,1 biliona elementów” | Szacunki mediów, nie oficjalne dane. |
+| „LEGO ma fabrykę w Polsce” | **Nie ma.** Najbliższe: Kladno (Czechy), Nyíregyháza (Węgry). |
 
 ---
 
@@ -337,7 +337,7 @@ Morał, który zapamiętałem: **czasem wygrywa nie ten, kto robi najwięcej, ty
 - Lokalizacje fabryk – https://www.lego.com/en-us/aboutus/lego-group/contact/locations
 
 **Test wytrzymałości (Open University / BBC)**
-- BBC „More or Less", grudzień 2012 – https://www.bbc.com/news/magazine-20578627
+- BBC „More or Less”, grudzień 2012 – https://www.bbc.com/news/magazine-20578627
 
 **Kiddicraft / Hilary Page**
 - https://en.wikipedia.org/wiki/Hilary_Page · http://www.brickfetish.com/timeline/1947.html
