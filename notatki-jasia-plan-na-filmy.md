@@ -2,6 +2,8 @@
 
 Spisane odręczne notatki Jasia z pomysłami na nowe filmy na jego kanał YouTube.
 
+> Baza wiedzy, struktura odcinków i scenariusze do każdego z tych tematów: [plan-nagrywek/](plan-nagrywek/)
+
 ## 1. Jak widzą zwierzęta?
 
 Opowiadam o tym, w jakich odcieniach i jak widzą zwierzęta – np. gołębie 360°, a psy na czarno i biało. Filmik możemy kręcić na dworze, np. z kotem na spacerze, oraz gdy mówimy o gołębiach – w parku, gdzie są gołębie.

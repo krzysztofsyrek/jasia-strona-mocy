@@ -22,6 +22,12 @@ Materiały robocze do odcinków na kanał Jasia. Dla każdego tematu jest osobny
 
 Oryginalna transkrypcja odręcznych notatek: [../notatki-jasia-plan-na-filmy.md](../notatki-jasia-plan-na-filmy.md)
 
+## Co zrobić najpierw
+
+1. **Siatkówka – nagrać i wypuścić teraz.** EuroVolley mężczyzn trwa 9–26 września 2026, Polska gra w Sofii. W trakcie mistrzostw temat sam się wyszukuje. Szczegóły: [05-sporty-cykl.md](05-sporty-cykl.md)
+2. **Poprawić dwa mity z oryginalnych notatek.** W odręcznym planie było „psy widzą na czarno i biało" i „gołębie 360°" – **oba są nieprawdziwe**. To nie problem, tylko prezent: obalenie własnego błędu to najmocniejszy materiał w odcinku o zwierzętach.
+3. **Zaklepać terminy u gości.** Weterynarz-okulista i planetarium mają kalendarze zajęte na tygodnie do przodu – pisz dużo wcześniej niż planujesz nagranie.
+
 ---
 
 ## Uniwersalna struktura odcinka 10–12 minut
